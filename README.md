@@ -47,14 +47,6 @@ PEIS 2026 (NIT Uttarakhand / Springer), co-authored with S. Abinaya and T. Deepi
 The best XGBoost model reaches ROC-AUC **0.916**, F1 0.5758, precision 0.7170 and recall 0.4810.
 
 
-### 🐝 Smart Apiculture Monitoring System
-Bare-metal Embedded C on an STM32F401CCU6 in Keil uVision. Reads a DHT11, an LDR and an electret mic preamp over I2C and ADC, and reports status on a 16x2 LCD and LEDs.
-
-### 🧩 Smaller builds
-- 🗄 **Distributed Storage & Replication Cluster**, a DynamoDB-style demo: Python, FastAPI and React/Vite, with consistent hashing, replication factor 3, UDP discovery and WebSockets. [repo](https://github.com/Goldmauler/DS_DynamoDB) 
-- 🌱 **LeafLift**: React/TypeScript, Node/Express, Socket.IO and MongoDB, with Haversine route matching and CO₂ tracking.
-- 🛒 **Amazon Intent-to-Cart Shopping Assistant**, a prototype: Next.js/TypeScript with Zustand, Fuse.js, Gemini and Sarvam AI (saaras:v3), tested with Vitest over a 1,008-item local catalog.
-
 <img src="divider.svg" alt="" width="100%">
 
 ## 🤝 Experience & community
