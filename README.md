@@ -21,7 +21,7 @@
 
 ```yaml
 degree:     B.Tech CSE, Amrita Vishwa Vidyapeetham (Jul 2023 – May 2027)
-cgpa:       8.47
+cgpa:       8.44
 location:   Coimbatore / Kerala, India
 focus:      full-stack apps, Python/FastAPI backends, data pipelines,
             multimodal AI workflows, embedded/systems prototypes
