@@ -17,7 +17,7 @@
 
 <img src="divider.svg" alt="" width="100%">
 
-## 🌿 At a glance
+## At a glance
 
 ```yaml
 degree:     B.Tech CSE, Amrita Vishwa Vidyapeetham (Jul 2023 – May 2027)
@@ -31,36 +31,36 @@ open_to:    software engineering, backend/APIs, applied AI/ML, systems
 
 <img src="divider.svg" alt="" width="100%">
 
-## 🛠 Featured work & research
+## Featured work & research
 
-### 💸 RISKOFF · AI-driven fintech risk platform
+### RISKOFF · AI-driven fintech risk platform
 React + FastAPI + Supabase (PostgreSQL & Auth). Gemini parses receipts, CSVs and audio, and a deterministic step normalizes CSV data. It scores DTI/EMI, enforces RBAC and keeps audit logs. 36 endpoints, covered by 121 pytest test functions across 8 files.
 [![repo](https://img.shields.io/badge/repo-RISKOFF-b7dcc8?style=flat-square&logo=github&logoColor=1f1f26)](https://github.com/anupama0307/Debuggers)
 
-### 🎙 Scaler AI Portfolio Agent
+### Scaler AI Portfolio Agent
 Next.js + TypeScript front end, FastAPI backend, ChromaDB RAG, Vapi voice, and Cal.com scheduling. Includes a 4s abort timeout with a graceful fallback.
 [![live](https://img.shields.io/badge/live-demo-f0b9a8?style=flat-square&logo=vercel&logoColor=1f1f26)](https://scaler-five-brown.vercel.app)
 [![repo](https://img.shields.io/badge/repo-scalar-b7dcc8?style=flat-square&logo=github&logoColor=1f1f26)](https://github.com/anupama0307/scalar) 
 
-### 🔥 Forest Fire Prediction · first-author research
+### Forest Fire Prediction · first-author research
 PEIS 2026 (NIT Uttarakhand / Springer), co-authored with S. Abinaya and T. Deepika. Fuses NASA FIRMS and ERA5 data, filters for leakage, and tests SMOTE / ENN / ADASYN resampling with threshold tuning.
 The best XGBoost model reaches ROC-AUC **0.916**, F1 0.5758, precision 0.7170 and recall 0.4810.
 
 
 <img src="divider.svg" alt="" width="100%">
 
-## 🤝 Experience & community
+## Experience & community
 
 | | |
 |---|---|
-| 🚗 **Visteon Scholar** | Phase 2 scholar, Jan – Aug 2026. Automotive ECU architectures, Embedded C, memory layouts, CAN/LIN/UART debugging. |
-| 🌦 **Infosys Springboard** | Virtual intern. FastAPI services combining Open-Meteo and OpenStreetMap data with XGBoost disaster-severity prediction, for rescue prioritization and resource allocation. |
-| 🤖 **Microsoft Teams AI Community** | Member of the AI Community Learning Program beta, Mar – Apr 2025. |
-| 🎒 **NSS Volunteer** | Aug 2024 – present, Tamil Nadu (including Madukkarai Government School). Teaching and outreach, blood donation camps, campus maintenance. |
+| **Visteon Scholar** | Phase 2 scholar, Jan – Aug 2026. Automotive ECU architectures, Embedded C, memory layouts, CAN/LIN/UART debugging. |
+| **Infosys Springboard** | Virtual intern. FastAPI services combining Open-Meteo and OpenStreetMap data with XGBoost disaster-severity prediction, for rescue prioritization and resource allocation. |
+| **Microsoft Teams AI Community** | Member of the AI Community Learning Program beta, Mar – Apr 2025. |
+| **NSS Volunteer** | Aug 2024 – present, Tamil Nadu (including Madukkarai Government School). Teaching and outreach, blood donation camps, campus maintenance. |
 
 <img src="divider.svg" alt="" width="100%">
 
-## 🧰 Stack & systems
+## Stack & systems
 
 **Languages**<br>
 ![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
@@ -129,11 +129,11 @@ The best XGBoost model reaches ROC-AUC **0.916**, F1 0.5758, precision 0.7170 an
 
 <img src="divider.svg" alt="" width="100%">
 
-## ✨ Recognition & certifications
+## Recognition & certifications
 
-- 🏅 **Flipkart GRID 7.0**, National Semi-Finalist (Aug 2025)
-- 🎨 **Adobe India Hackathon 2025**, participant (Jul 2025)
-- 📜 **NPTEL / Google certifications**
+- **Flipkart GRID 7.0**, National Semi-Finalist (Aug 2025)
+- **Adobe India Hackathon 2025**, participant (Jul 2025)
+- **NPTEL / Google certifications**
   - Data Mining, IIT Kharagpur (Mar 2025)
   - Foundations of Cybersecurity, Google (Mar 2024)
   - Intro to Machine Learning, IIT Kharagpur (Sep 2024)
@@ -142,7 +142,7 @@ The best XGBoost model reaches ROC-AUC **0.916**, F1 0.5758, precision 0.7170 an
 
 <img src="divider.svg" alt="" width="100%">
 
-## 💬 Say hi
+## Say hi
 
 I like problems where the idea is clear and the engineering is a bit messy: tight latency, noisy sensors, awkward datasets.
 If you're hiring for backend, applied AI or systems work, or just want to compare notes, [email me](mailto:anupamanairmail@gmail.com).
