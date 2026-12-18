@@ -40,21 +40,20 @@ React + FastAPI + Supabase (PostgreSQL & Auth). Gemini parses receipts, CSVs and
 ### 🎙 Scaler AI Portfolio Agent
 Next.js + TypeScript front end, FastAPI backend, ChromaDB RAG, Vapi voice, and Cal.com scheduling. Includes a 4s abort timeout with a graceful fallback.
 [![live](https://img.shields.io/badge/live-demo-f0b9a8?style=flat-square&logo=vercel&logoColor=1f1f26)](https://scaler-five-brown.vercel.app)
-[![repo](https://img.shields.io/badge/repo-scalar-b7dcc8?style=flat-square&logo=github&logoColor=1f1f26)](https://github.com/anupama0307/scalar) `[VERIFY: repo name]`
+[![repo](https://img.shields.io/badge/repo-scalar-b7dcc8?style=flat-square&logo=github&logoColor=1f1f26)](https://github.com/anupama0307/scalar) 
 
 ### 🔥 Forest Fire Prediction · first-author research
 PEIS 2026 (NIT Uttarakhand / Springer), co-authored with S. Abinaya and T. Deepika. Fuses NASA FIRMS and ERA5 data, filters for leakage, and tests SMOTE / ENN / ADASYN resampling with threshold tuning.
 The best XGBoost model reaches ROC-AUC **0.916**, F1 0.5758, precision 0.7170 and recall 0.4810.
-[![paper](https://img.shields.io/badge/paper-Springer-c9bff0?style=flat-square&logo=springer&logoColor=1f1f26)]([VERIFY: DOI/URL])
+
 
 ### 🐝 Smart Apiculture Monitoring System
 Bare-metal Embedded C on an STM32F401CCU6 in Keil uVision. Reads a DHT11, an LDR and an electret mic preamp over I2C and ADC, and reports status on a 16x2 LCD and LEDs.
-[![repo](https://img.shields.io/badge/repo-apiculture-b7dcc8?style=flat-square&logo=github&logoColor=1f1f26)]([VERIFY: repo link])
 
 ### 🧩 Smaller builds
-- 🗄 **Distributed Storage & Replication Cluster**, a DynamoDB-style demo: Python, FastAPI and React/Vite, with consistent hashing, replication factor 3, UDP discovery and WebSockets. [repo](https://github.com/Goldmauler/DS_DynamoDB) `[VERIFY: ownership / fork status]`
-- 🌱 **LeafLift**: React/TypeScript, Node/Express, Socket.IO and MongoDB, with Haversine route matching and CO₂ tracking. [repo]([VERIFY: repo link])
-- 🛒 **Amazon Intent-to-Cart Shopping Assistant**, a prototype: Next.js/TypeScript with Zustand, Fuse.js, Gemini and Sarvam AI (saaras:v3), tested with Vitest over a 1,008-item local catalog. [repo]([VERIFY: repo link])
+- 🗄 **Distributed Storage & Replication Cluster**, a DynamoDB-style demo: Python, FastAPI and React/Vite, with consistent hashing, replication factor 3, UDP discovery and WebSockets. [repo](https://github.com/Goldmauler/DS_DynamoDB) 
+- 🌱 **LeafLift**: React/TypeScript, Node/Express, Socket.IO and MongoDB, with Haversine route matching and CO₂ tracking.
+- 🛒 **Amazon Intent-to-Cart Shopping Assistant**, a prototype: Next.js/TypeScript with Zustand, Fuse.js, Gemini and Sarvam AI (saaras:v3), tested with Vitest over a 1,008-item local catalog.
 
 <img src="divider.svg" alt="" width="100%">
 
